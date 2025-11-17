@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "56499026340",
+    "project_id": "loginquinto-103ab",
+    "storage_bucket": "loginquinto-103ab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:56499026340:android:6ed02595455943607ee931",
+        "android_client_info": {
+          "package_name": "com.example.loginquinto"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDt2YU0hkknBDk0ty_lUjGodsF0pxsEr64"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
